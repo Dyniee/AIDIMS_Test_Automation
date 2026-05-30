@@ -1,0 +1,9 @@
+.env
+newman-report.json
+
+aidims-backend/aidims-backend/dicom_uploads/
+aidims-frontend/public/dicom_uploads/
+
+node_modules/
+target/
+scratch/

@@ -35,7 +35,7 @@ function cleanSecret(val) {
 const JIRA_DOMAIN = cleanSecret(process.env.JIRA_DOMAIN); // e.g., https://your-domain.atlassian.net
 const JIRA_EMAIL = cleanSecret(process.env.JIRA_EMAIL);
 const JIRA_TOKEN = cleanSecret(process.env.JIRA_TOKEN);
-const JIRA_PROJECT_KEY = cleanSecret(process.env.JIRA_PROJECT_KEY || 'KAN'); // Default Project Key
+const JIRA_PROJECT_KEY = cleanSecret(process.env.JIRA_PROJECT_KEY || 'SCRUM'); // Default Project Key
 const REPORT_PATH = cleanSecret(process.env.NEWMAN_REPORT_PATH || './newman-report.json');
 
 if (!JIRA_DOMAIN || !JIRA_EMAIL || !JIRA_TOKEN) {
@@ -211,7 +211,7 @@ async function run() {
                                 }
                             ]
                         },
-                        issuetype: { name: 'Bug' }
+                        issuetype: { name: 'Task' }
                     }
                 };
 
